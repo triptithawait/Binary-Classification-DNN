@@ -28,11 +28,11 @@ Perfect separation of XOR decision boundary
 | 500-1000    | **~100%**       | Near-Zero     |[file:29]
 
 ## 🖼 Screenshots
-<!--
-1. [XOR Dataset Scatter Plot] - Perfect visualization of non-linear XOR boundary
-2. [Training Loss/Accuracy Curves] - Shows convergence from 50% → 100% accuracy
-3. [Model Architecture Diagram] - Input(2) → Hidden(4) → Output(1)
--->
+<img width="913" height="590" alt="image" src="https://github.com/user-attachments/assets/ffca599c-f0d4-4646-86b2-f1d4d788b6cd" />
+
+<img width="765" height="567" alt="image" src="https://github.com/user-attachments/assets/47aa595c-d160-4629-84c7-908b6458b2cf" />
+
+
 
 ## 🚀 Quick Start
 1. **Clone the repo:**
